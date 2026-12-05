@@ -36,7 +36,7 @@ jobs:
         with:
           mode: status
 
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         if: steps.gate.outputs.run == 'true'
       # DEVELOPER_DIR, not `sudo xcode-select`: the self-hosted runner has no
       # passwordless sudo, and a job-scoped env var leaves the machine's global
